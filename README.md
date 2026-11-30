@@ -39,15 +39,6 @@
 
 ---
 
-## Research Interests
-
-- **Model compression**: pruning, quantization, and lightweight architecture design
-- **Efficient vision & multimodal models**: token pruning and faster inference for VLMs and generative models
-- **Accuracy–efficiency trade-offs**: keeping quality while cutting parameters, FLOPs, and latency for real-time and edge deployment
-- **Applications**: medical and visual AI, where compute and latency budgets really matter
-
----
-
 ## Publications
 
 ### 1. Automatic Object Transformation in Image via FLUX Inpainting with Multi-LoRA Condition Decomposition
