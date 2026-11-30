@@ -16,15 +16,14 @@
 ##  About Me
 
 - **ETRI 하계 연구연수생** (2026.07.01 ~ 2026.08.31)
-- 🧪 **한국물리학회 학부생 물리연구 경진대회 본선 진출** (2026년 10)
-- 📝 학술대회 논문 **3편** (공동 제1저자) · 🏆 경량 생성 모델 연구로 **우수 발표 논문상** 수상
-- 🌱 **효율적인 머신러닝(Efficient AI) 분야 석사 연구 기회**를 찾고 있습니다
+- **한국물리학회 학부생 물리연구 경진대회 본선 진출** (2026년 10)
+- 학술대회 논문 **3편** (공동 제1저자) · 🏆 경량 생성 모델 연구로 **우수 발표 논문상** 수상
 
 ---
 
-## 💼 Experience
+## Experience
 
-### 🔬 한국전자통신연구원(ETRI) 하계 연구연수생
+### 한국전자통신연구원(ETRI) 하계 연구연수생
 `2026.07.01 ~ 2026.08.31` · 소재부품연구본부 엑스선-테라헤르츠 부품 연구실 · 대전 본원
 
 > **OpenGATE (Geant4)** 기반 **몬테카를로 시뮬레이션으로 의료 X선 영상** 연구
@@ -33,14 +32,14 @@
 - **X선 투과·산란 분석**: Gd₂O₃ 단일 판 및 PETP/Gd₂O₃ 적층 구조에서 Mo/Mo X선의 투과·산란 특성 측정
 - **관상동맥질환 photon-counting CT**: XCAT 기반 심장·관상동맥 팬텀(아이오딘 조영 혈액, 석회화 플라그)과 PCCT 스캐너 모델을 구축해 conventional · U-Net 기반 · physics-guided 물질분해(material decomposition) 성능 평가
 
-### ☁️ 클라우드스퀘어(주) 현장실습생
+### 클라우드스퀘어(주) 현장실습생
 `2025.07.23 ~ 2025.08.22` · 총 160시간
 - 클라우드 직무: 클라우드 설정·구조 설계 및 클라우드 기반 업무 수행
 - 현업 업무를 팀 프로젝트로 수행하고 결과 발표
 
 ---
 
-## 🎯 Research Interests
+## Research Interests
 
 - **Model compression**: pruning, quantization, 경량 아키텍처 설계
 - **Efficient vision & multimodal models**: VLM과 생성 모델의 token pruning 및 추론 가속
@@ -49,20 +48,7 @@
 
 ---
 
-## ⚡ Why Efficient AI?
-
-제 프로젝트에서 가장 흥미로웠던 질문은 대부분 **"품질을 유지하면서 얼마나 줄일 수 있을까?"** 였습니다.
-
-| 작업 | 무엇을 가볍게 / 빠르게 했는가 | 결과 |
-|---|---|---|
-| 🌀 **Lightweight CycleGAN** | Residual block 축소(9 → 4), 채널 폭 조정, Depthwise Conv 실험 | **Params −52%**, **FLOPs −55%**, **FPS 약 1.6배**, PSNR·SSIM도 향상 |
-| 🔥 **YOLOv11 화재 탐지** | 실시간 다중 분류 탐지기 설계 | mAP@50 ≈ 0.8에서 **53~67 FPS** |
-| 🛏️ **Ulcer-Prevention-AI** | YOLO-Pose 위에 작은 GCN 보정 단계 추가 | 속도 손실 거의 없이 (49.91 → 49.89 FPS) PCKh@0.5 **0.628 → 0.819** |
-| 🖼️ **FLUX 현지화** | 전체 fine-tuning 대신 파라미터 효율적인 LoRA, 6-step 확산 모델 사용 | 전체 모델 학습 없이 객체 변환 |
-
----
-
-## 📝 Publications
+## Publications
 
 ### 1. FLUX 인페인팅과 다중 LoRA 조건 분리를 이용한 영상 객체 자동 변환
 **강민수**†, 정아영†, 김남호(KBS), 김준화‡<br/>
@@ -94,20 +80,20 @@
 
 ---
 
-## 🚀 Projects
+## Projects
 
 | 프로젝트 | 설명 | Stack |
 |---|---|---|
-| 🛏️ [**Ulcer-Prevention-AI-System**](https://github.com/neodle/Ulcer-Prevention-AI-System) | 자세 추정 + 32채널 압력 센서로 욕창 위험을 실시간 모니터링. GCN 기반 keypoint 보정으로 **PCKh@0.5 0.628 → 0.819** | YOLO-Pose, GCN, Arduino |
-| 🌀 [**Lightweight-CycleGAN**](https://github.com/neodle/Lightweight-CycleGAN) | 경량화 CycleGAN 색상화 (KAICTS 우수 발표 논문상) | PyTorch |
-| 🖼️ [**FLUX Localization Pipeline**](https://github.com/neodle/flux-localization-pipeline-1) | Grounding DINO + SAM + FLUX 다중 LoRA 기반 객체 자동 현지화 | FLUX, SAM, LoRA |
-| 🔥 [**Wildfire Detection (YOLOv11)**](https://github.com/neodle/Wildfire-Progression-Detection) | 화재 규모·연기 밀도 기반 다중 분류 실시간 탐지 | YOLOv11 |
-| 🎨 [**Gray-to-Color (pix2pix)**](https://github.com/neodle/Gray-to-color-colorization-pix2pix-based) | U-Net + PatchGAN 기반 흑백 사진 색상화 및 Flask 웹 데모 | PyTorch, Flask |
-| ☁️ [**NCP LMS Project**](https://github.com/neodle/NCP-Yuhan-univ.LMS-Project) | NAVER Cloud 서비스를 활용한 나라장터 공공조달 업무 LMS | NCP, HTML |
+| [**Ulcer-Prevention-AI-System**](https://github.com/neodle/Ulcer-Prevention-AI-System) | 자세 추정 + 32채널 압력 센서로 욕창 위험을 실시간 모니터링. GCN 기반 keypoint 보정으로 **PCKh@0.5 0.628 → 0.819** | YOLO-Pose, GCN, Arduino |
+| [**Lightweight-CycleGAN**](https://github.com/neodle/Lightweight-CycleGAN) | 경량화 CycleGAN 색상화 (KAICTS 우수 발표 논문상) | PyTorch |
+| [**FLUX Localization Pipeline**](https://github.com/neodle/flux-localization-pipeline-1) | Grounding DINO + SAM + FLUX 다중 LoRA 기반 객체 자동 현지화 | FLUX, SAM, LoRA |
+| [**Wildfire Detection (YOLOv11)**](https://github.com/neodle/Wildfire-Progression-Detection) | 화재 규모·연기 밀도 기반 다중 분류 실시간 탐지 | YOLOv11 |
+| [**Gray-to-Color (pix2pix)**](https://github.com/neodle/Gray-to-color-colorization-pix2pix-based) | U-Net + PatchGAN 기반 흑백 사진 색상화 및 Flask 웹 데모 | PyTorch, Flask |
+| [**NCP LMS Project**](https://github.com/neodle/NCP-Yuhan-univ.LMS-Project) | NAVER Cloud 서비스를 활용한 나라장터 공공조달 업무 LMS | NCP, HTML |
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **AI / Vision**<br/>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -127,24 +113,16 @@
 
 ---
 
-## 🏆 Awards
+## Awards
 
 | 수상 | 내용 | 기관 | 날짜 |
 |---|---|---|:---:|
-| 🥇 **우수 발표 논문상** | *CycleGAN기반 색상화 성능 유지와 처리 속도 향상* | 한국인공지능융합기술학회 (KAICTS) | 2025.11.15 |
-| 🧪 **본선 진출** (2026.10 본선) | *[학부생 물리연구 경진대회](https://www.kps.or.kr/content/def/view.php?ft=29)* | 한국물리학회 (KPS) | 2026.10 |
+| **우수 발표 논문상** | *CycleGAN기반 색상화 성능 유지와 처리 속도 향상* | 한국인공지능융합기술학회 (KAICTS) | 2025.11.15 |
+| **본선 진출** (2026.10 본선) | *[학부생 물리연구 경진대회](https://www.kps.or.kr/content/def/view.php?ft=29)* | 한국물리학회 (KPS) | 2026.10 |
 
 ---
 
-## 🎓 Coursework
-
-| 강의 | 강사 | 주최 | 주요 내용 |
-|---|---|---|---|
-| **PyTorch 고급 특강** | [Youngwan Lee](https://github.com/youngwanLEE) — ETRI 선임연구원 · KAIST MLAI 박사과정 | ETRI | 머신러닝, Transformer, Vision Transformer (ViT) |
-
----
-
-## 📜 Certifications
+## Certifications
 
 ![NCP](https://img.shields.io/badge/NCP-NAVER%20Cloud%20Professional-03C75A?style=for-the-badge&logo=naver&logoColor=white)
 ![NCA](https://img.shields.io/badge/NCA-NAVER%20Cloud%20Associate-03C75A?style=for-the-badge&logo=naver&logoColor=white)
