@@ -24,7 +24,7 @@
 ## Experience
 
 ### Summer Research Trainee · ETRI
-`Jul 1, 2026 – Aug 31, 2026` · Electronics and Telecommunications Research Institute · X-ray & Terahertz Components Research Section · Daejeon, Korea
+`Jul 1, 2026 – Aug 31, 2026` · Electronics and Telecommunications Research Institute · Physical AI laboratory · X-ray & Terahertz Components Research Section · Daejeon, Korea
 
 > **Medical X-ray imaging research through Monte Carlo simulation** with **OpenGATE (Geant4)**
 - **Simulation pipeline**: built baseline SPECT (Tc-99m) and X-ray CT simulations (source → phantom → detector → ROOT/image output), migrated OpenGATE v9 macros to v10 Python, and ran large-scale jobs on a GPU server
