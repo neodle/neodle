@@ -43,7 +43,7 @@
 
 ### 1. Automatic Object Transformation in Image via FLUX Inpainting with Multi-LoRA Condition Decomposition
 **Minsoo Kang**†, Ayoung Jeong†, Namho Kim (KBS), Junhwa Kim‡<br/>
-`KIBME 2026 Summer Conference` (The Korean Institute of Broadcast and Media Engineers) · Co-first author · In collaboration with KBS · [💻 Code](https://github.com/neodle/flux-localization-pipeline-1)
+`KIBME 2026 Summer Conference` (The Korean Institute of Broadcast and Media Engineers) · Co-first author · In collaboration with KBS · [Code](https://github.com/neodle/flux-localization-pipeline-1)
 
 > A pipeline that automates **visual localization** of OTT content (replacing signs, logos, and products)
 - Text-prompted object detection with **Grounding DINO** → pixel-level masks with **SAM**
@@ -52,7 +52,7 @@
 
 ### 2. Maintaining Colorization Quality While Improving Speed with a Lightweight CycleGAN 🏆
 **Minsoo Kang**† et al. (4 authors, Konyang University)<br/>
-`KAICTS 2025 Fall Conference` (Korea Artificial-Intelligence Convergence Technology Society) · Nov 2025 · Co-first author · **Excellent Paper Award** · [💻 Code](https://github.com/neodle/Lightweight-CycleGAN)
+`KAICTS 2025 Fall Conference` (Korea Artificial-Intelligence Convergence Technology Society) · Nov 2025 · Co-first author · **Excellent Paper Award** · [Code](https://github.com/neodle/Lightweight-CycleGAN)
 
 > Grayscale image colorization that **keeps quality while running faster** through a lighter generator
 - Reduced residual blocks (9 → 6 → 4) and channel width (1.0 → 0.25), plus depthwise-convolution experiments
@@ -61,7 +61,7 @@
 
 ### 3. Design and Performance Evaluation of a YOLOv11-based Multi-class Fire Detection Model
 **Minsoo Kang**† et al. (3 authors, Konyang University)<br/>
-`KAICTS 2025 Fall Conference` (Korea Artificial-Intelligence Convergence Technology Society) · Nov 2025 · Co-first author · [💻 Code](https://github.com/neodle/Wildfire-Progression-Detection)
+`KAICTS 2025 Fall Conference` (Korea Artificial-Intelligence Convergence Technology Society) · Nov 2025 · Co-first author · [Code](https://github.com/neodle/Wildfire-Progression-Detection)
 
 > Going beyond binary fire/smoke detection to **5 classes by fire size and smoke density**
 - Cleaned a public dataset and hand-labeled all 3,258 images to build a high-quality dataset
