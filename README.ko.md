@@ -27,7 +27,7 @@
 `2026.07.01 ~ 2026.08.31` · 소재부품연구본부 엑스선-테라헤르츠 부품 연구실 · 대전 본원
 
 > **OpenGATE (Geant4)** 기반 **몬테카를로 시뮬레이션으로 의료 X선 영상** 연구
-- **시뮬레이션 파이프라인**: SPECT(Tc-99m)·X선 CT 베이스라인 시뮬레이션 구축 (선원 → 팬텀 → 검출기 → ROOT/영상 출력), OpenGATE v9 매크로를 v10 Python으로 변환, GPU 서버에서 대규모 시뮬레이션 수행
+- **시뮬레이션 파이프라인**: SPECT(Tc-99m)·X선 CT 베이스라인 시뮬레이션 구축 (선원 → 팬텀 → 검출기 → ROOT/영상 출력)
 - **조영증강 유방촬영 (K-edge subtraction)**: SpekPy X선 스펙트럼으로 이중 에너지(LE/HE) 아이오딘 영상을 모사하고, 관전압·필터 조건과 유방 팬텀 두께(20~50 mm)에 따른 아이오딘 CNR 비교
 - **X선 투과·산란 분석**: Gd₂O₃ 단일 판 및 PETP/Gd₂O₃ 적층 구조에서 Mo/Mo X선의 투과·산란 특성 측정
 - **관상동맥질환 photon-counting CT**: XCAT 기반 심장·관상동맥 팬텀(아이오딘 조영 혈액, 석회화 플라그)과 PCCT 스캐너 모델을 구축해 conventional · U-Net 기반 · physics-guided 물질분해(material decomposition) 성능 평가
