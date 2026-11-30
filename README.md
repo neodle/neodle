@@ -112,14 +112,6 @@
 
 ---
 
-##  Coursework
-
-| Course | Instructor | Host | Topics |
-|---|---|---|---|
-| **PyTorch Advanced Special Lecture** | [Youngwan Lee](https://github.com/youngwanLEE) — Senior Researcher at ETRI · Ph.D. student, MLAI @ KAIST | ETRI | Machine learning, Transformer, Vision Transformer (ViT) |
-
----
-
 ##  Certifications
 
 ![NCP](https://img.shields.io/badge/NCP-NAVER%20Cloud%20Professional-03C75A?style=for-the-badge&logo=naver&logoColor=white)
