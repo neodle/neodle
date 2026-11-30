@@ -52,16 +52,16 @@
 
 ### 1. FLUX 인페인팅과 다중 LoRA 조건 분리를 이용한 영상 객체 자동 변환
 **강민수**†, 정아영†, 김남호(KBS), 김준화‡<br/>
-`2026 한국방송·미디어공학회 하계학술대회` · 공동 제1저자 · KBS 협업 · [💻 Code](https://github.com/neodle/flux-localization-pipeline-1)
+`2026 한국방송·미디어공학회 하계학술대회` · 공동 제1저자 · KBS 협업 · [Code](https://github.com/neodle/flux-localization-pipeline-1)
 
 > OTT 콘텐츠의 **시각 현지화**(간판·로고·제품 교체)를 자동화하는 파이프라인
 - **Grounding DINO**로 텍스트 기반 객체 탐지 → **SAM**으로 픽셀 단위 마스크 생성
 - 배경은 **Fill**, 참조 객체는 **Subject** 조건으로 분리하고 **Denoising LoRA**로 확산 오차 보정
 - 배경의 조명·구조는 유지하면서 객체 정체성까지 보존, 가려짐(Occlusion) 상황에서도 안정적인 결과
 
-### 2. CycleGAN 기반 색상화 성능 유지와 처리 속도 향상 🏆
+### 2. CycleGAN 기반 색상화 성능 유지와 처리 속도 향상 
 **강민수**†, 강준혁†, 장승기†, 김준화 (건양대학교)<br/>
-`2025 한국인공지능융합기술학회(KAICTS) 추계학술대회` · 2025.11 · 공동 제1저자 · **우수 발표 논문상** · [💻 Code](https://github.com/neodle/Lightweight-CycleGAN)
+`2025 한국인공지능융합기술학회(KAICTS) 추계학술대회` · 2025.11 · 공동 제1저자 · **우수 발표 논문상** · [Code](https://github.com/neodle/Lightweight-CycleGAN)
 
 > 생성기 구조를 경량화해 **품질은 유지하고 속도는 올린** 흑백 이미지 색상화
 - Residual block 수(9→6→4)와 채널 폭(1.0→0.25) 축소, Depthwise Conv 실험
@@ -70,7 +70,7 @@
 
 ### 3. YOLOv11 기반 화재 다중 분류 탐지 모델 설계 및 성능 평가
 **강민수**†, 장근혁†, 김한섭 (건양대학교)<br/>
-`2025 한국인공지능융합기술학회(KAICTS) 추계학술대회` · 2025.11 · 공동 제1저자 · [💻 Code](https://github.com/neodle/Wildfire-Progression-Detection)
+`2025 한국인공지능융합기술학회(KAICTS) 추계학술대회` · 2025.11 · 공동 제1저자 · [Code](https://github.com/neodle/Wildfire-Progression-Detection)
 
 > 기존 fire/smoke 이진 분류를 넘어 **화재 규모·연기 밀도별 5-class 탐지**
 - 공개 데이터 정제 후 3,258장을 전부 수동 라벨링해 고품질 데이터셋 구축
